@@ -146,7 +146,7 @@ export default function AreaReports() {
             <div className="p-6 overflow-y-auto">
               <div className="rounded-xl overflow-hidden mb-6 border border-slate-200 dark:border-slate-700 shadow-sm">
                 <img 
-                  src={`https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=1000`} 
+                  src={`https://stupid-coffee-cow.myfilebase.com/ipfs/QmYFVRvQZA6wGmWDPypzTf64DgU4WMyqySV59GxL7Yqog7`} 
                   alt="Distribution Documentation" 
                   className="w-full h-64 object-cover"
                   referrerPolicy="no-referrer"
